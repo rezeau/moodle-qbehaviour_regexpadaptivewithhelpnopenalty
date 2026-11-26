@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-require_once(dirname(__FILE__) . '/../regexpadaptivewithhelp/renderer.php');
+require_once(__DIR__ . '/../regexpadaptivewithhelp/renderer.php');
 
 /**
  * Renderer for outputting parts of a question belonging to the legacy adaptive (no penalties) behaviour.
