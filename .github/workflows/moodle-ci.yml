@@ -25,8 +25,8 @@ jobs:
           MYSQL_COLLATION_SERVER: "utf8mb4_unicode_ci"
         ports:
           - 3306:3306
-       options: --health-cmd="mariadb-admin ping" --health-interval 10s --health-timeout 5s --health-retries 5
-       
+        options: --health-cmd="mariadb-admin ping" --health-interval 10s --health-timeout 5s --health-retries 5
+
     strategy:
       fail-fast: false
       matrix:
@@ -73,7 +73,7 @@ jobs:
 
       - name: Install moodle-plugin-ci
         run: |
-          moodle-plugin-ci add-plugin --branch main rezeau/moodle-qbehaviour_regexpadaptivewithhelp
+          moodle-plugin-ci add-plugin --branch main rezeau/moodle-qbehaviour_regexpadaptivewithhelpnopenalty
           moodle-plugin-ci add-plugin --branch main rezeau/moodle-qtype_regexp
           moodle-plugin-ci install --plugin ./plugin --db-host=127.0.0.1
         env:
