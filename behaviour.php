@@ -24,7 +24,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-require_once(dirname(__FILE__) . '/../regexpadaptivewithhelp/behaviour.php');
+require_once(__DIR__ . '/../regexpadaptivewithhelp/behaviour.php');
 
 /**
  * Question behaviour for regexpadaptivewithhelp mode, with no penalties.
