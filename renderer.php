@@ -39,8 +39,7 @@ class qbehaviour_regexpadaptivewithhelpnopenalty_renderer extends qbehaviour_reg
      * @param qbehaviour_adaptive_mark_details $details the details.
      * @param question_display_options $options the options
      */
-    protected function grading_details(qbehaviour_adaptive_mark_details $details,
-                    question_display_options $options) {
+    protected function grading_details(qbehaviour_adaptive_mark_details $details, question_display_options $options) {
         $mark = $details->get_formatted_marks($options->markdp);
         return get_string('gradingdetails', 'qbehaviour_adaptive', $mark);
     }
@@ -61,5 +60,4 @@ class qbehaviour_regexpadaptivewithhelpnopenalty_renderer extends qbehaviour_reg
         $helptexts[3] = get_string('getwordorpunctuation', 'qbehaviour_regexpadaptivewithhelpnopenalty');
         return $helptexts;
     }
-
 }
